@@ -390,7 +390,7 @@ onMounted(() => {
         </a>
 
         <a
-          href="https://wa.me/529991577905"
+          src="https://i.pravatar.cc/250"
           target="_blank"
           class="bg-green-500 px-8 py-5 rounded-2xl flex items-center gap-3 hover:scale-105 transition"
         >
