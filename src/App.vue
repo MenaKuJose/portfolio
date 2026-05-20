@@ -45,6 +45,7 @@ onMounted(() => {
 <div class="bg-slate-950 text-white overflow-hidden">
 
   <!-- BACKGROUND -->
+
   <div class="fixed inset-0 -z-10">
 
     <div class="absolute w-[500px] h-[500px] bg-cyan-500/20 blur-3xl rounded-full top-0 left-0"></div>
@@ -65,11 +66,41 @@ onMounted(() => {
 
       <ul class="hidden md:flex gap-8 text-sm">
 
-        <li><a href="#inicio" class="hover:text-cyan-400 transition">Inicio</a></li>
-        <li><a href="#sobre" class="hover:text-cyan-400 transition">Sobre mí</a></li>
-        <li><a href="#skills" class="hover:text-cyan-400 transition">Skills</a></li>
-        <li><a href="#experiencia" class="hover:text-cyan-400 transition">Experiencia</a></li>
-        <li><a href="#contacto" class="hover:text-cyan-400 transition">Contacto</a></li>
+        <li>
+          <a href="#inicio" class="hover:text-cyan-400 transition">
+            Inicio
+          </a>
+        </li>
+
+        <li>
+          <a href="#sobre" class="hover:text-cyan-400 transition">
+            Sobre mí
+          </a>
+        </li>
+
+        <li>
+          <a href="#skills" class="hover:text-cyan-400 transition">
+            Skills
+          </a>
+        </li>
+
+        <li>
+          <a href="#experiencia" class="hover:text-cyan-400 transition">
+            Experiencia
+          </a>
+        </li>
+
+        <li>
+          <a href="#proyectos" class="hover:text-cyan-400 transition">
+            Proyectos
+          </a>
+        </li>
+
+        <li>
+          <a href="#contacto" class="hover:text-cyan-400 transition">
+            Contacto
+          </a>
+        </li>
 
       </ul>
 
@@ -91,7 +122,7 @@ onMounted(() => {
 
       <img
         src="/jose.jpg"
-        class="w-44 h-44 rounded-full mx-auto border-4 border-cyan-400 shadow-2xl"
+        class="w-44 h-44 rounded-full mx-auto border-4 border-cyan-400 shadow-2xl hover:scale-105 transition duration-500"
       />
 
       <h1 class="text-6xl font-extrabold mt-8">
@@ -177,22 +208,22 @@ onMounted(() => {
           class="grid grid-cols-2 gap-6"
         >
 
-          <div class="bg-slate-900 p-8 rounded-3xl text-center">
+          <div class="bg-slate-900 p-8 rounded-3xl text-center hover:scale-105 transition">
             <Code class="mx-auto mb-4 text-cyan-400" :size="40"/>
             <h3 class="font-bold text-xl">Frontend</h3>
           </div>
 
-          <div class="bg-slate-900 p-8 rounded-3xl text-center">
+          <div class="bg-slate-900 p-8 rounded-3xl text-center hover:scale-105 transition">
             <Database class="mx-auto mb-4 text-cyan-400" :size="40"/>
             <h3 class="font-bold text-xl">Backend</h3>
           </div>
 
-          <div class="bg-slate-900 p-8 rounded-3xl text-center">
+          <div class="bg-slate-900 p-8 rounded-3xl text-center hover:scale-105 transition">
             <Globe class="mx-auto mb-4 text-cyan-400" :size="40"/>
             <h3 class="font-bold text-xl">APIs</h3>
           </div>
 
-          <div class="bg-slate-900 p-8 rounded-3xl text-center">
+          <div class="bg-slate-900 p-8 rounded-3xl text-center hover:scale-105 transition">
             <Smartphone class="mx-auto mb-4 text-cyan-400" :size="40"/>
             <h3 class="font-bold text-xl">Mobile</h3>
           </div>
@@ -232,6 +263,10 @@ onMounted(() => {
             'JavaScript',
             'MySQL',
             'Django',
+            'CSS',
+            'Python',
+            'Git',
+            'GitHub',
             'REST APIs'
           ]"
           :key="skill"
@@ -250,80 +285,265 @@ onMounted(() => {
 
   </section>
 
-  <!-- EXPERIENCIA -->
+<!-- EXPERIENCIA -->
 
-  <section
-    id="experiencia"
-    class="py-32 px-8"
-  >
+<section
+  id="experiencia"
+  class="py-32 px-8"
+>
 
-    <div class="max-w-5xl mx-auto">
+  <div class="max-w-6xl mx-auto">
 
-      <h2
-        data-aos="fade-right"
-        class="text-5xl font-bold text-cyan-400 mb-20"
+    <h2
+      data-aos="fade-right"
+      class="text-5xl font-bold text-cyan-400 mb-20"
+    >
+      Experiencia Profesional
+    </h2>
+
+    <div class="space-y-12">
+
+      <!-- EXPERIENCIA 1 -->
+
+      <div
+        data-aos="fade-up"
+        class="bg-white/5 border border-white/10 p-10 rounded-3xl backdrop-blur-xl hover:scale-[1.02] transition duration-500"
       >
-        Experiencia
-      </h2>
 
-      <div class="space-y-10">
+        <h3 class="text-3xl font-bold mb-3">
+          Proyecto Inventario Web
+        </h3>
 
-        <div
-          data-aos="fade-up"
-          class="bg-white/5 border border-white/10 p-10 rounded-3xl"
-        >
+        <p class="text-cyan-400 text-lg">
+          2026 • Django • SQLite • PostgreSQL
+        </p>
+
+        <div class="w-24 h-1 bg-cyan-400 rounded-full mt-5 mb-8"></div>
+
+        <p class="text-slate-300 leading-9 text-lg">
+
+          Desarrollo de aplicación web para gestión de inventario
+          de equipos electrónicos en CEDE Maxcanú, Yucatán.
+
+          Implementación de funcionalidades CRUD,
+          vistas administrativas, reloj checador
+          y módulos de soporte técnico.
+
+          Integración de SQLite en entorno local
+          con arquitectura preparada para PostgreSQL
+          en la nube.
+
+        </p>
+
+      </div>
+
+      <!-- EXPERIENCIA 2 -->
+
+      <div
+        data-aos="fade-up"
+        class="bg-white/5 border border-white/10 p-10 rounded-3xl backdrop-blur-xl hover:scale-[1.02] transition duration-500"
+      >
+
+        <h3 class="text-3xl font-bold mb-3">
+          Aplicación Flutter
+        </h3>
+
+        <p class="text-cyan-400 text-lg">
+          2025 • Flutter • MySQL
+        </p>
+
+        <div class="w-24 h-1 bg-cyan-400 rounded-full mt-5 mb-8"></div>
+
+        <p class="text-slate-300 leading-9 text-lg">
+
+          Desarrollo de aplicación móvil enfocada
+          en gestión de rutas y disponibilidad.
+
+          Implementación de notificaciones,
+          panel administrativo y conexión
+          con base de datos MySQL.
+
+          Diseño moderno y responsivo
+          orientado a experiencia de usuario.
+
+        </p>
+
+      </div>
+
+      <!-- EXPERIENCIA 3 -->
+
+      <div
+        data-aos="fade-up"
+        class="bg-white/5 border border-white/10 p-10 rounded-3xl backdrop-blur-xl hover:scale-[1.02] transition duration-500"
+      >
+
+        <h3 class="text-3xl font-bold mb-3">
+          Laravel Full Stack
+        </h3>
+
+        <p class="text-cyan-400 text-lg">
+          2024 - 2025 • Laravel • Vue.js
+        </p>
+
+        <div class="w-24 h-1 bg-cyan-400 rounded-full mt-5 mb-8"></div>
+
+        <p class="text-slate-300 leading-9 text-lg">
+
+          Desarrollo de sitios web modernos
+          utilizando Laravel, Vue.js,
+          HTML, CSS y JavaScript.
+
+          Implementación de formularios dinámicos,
+          validación de datos,
+          APIs REST y optimización visual.
+
+          Mantenimiento técnico y desarrollo
+          de soluciones para clientes locales.
+
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- PROYECTOS -->
+
+<section
+  id="proyectos"
+  class="py-32 px-8 bg-slate-900"
+>
+
+  <div class="max-w-6xl mx-auto">
+
+    <h2
+      data-aos="fade-right"
+      class="text-5xl font-bold text-cyan-400 mb-20"
+    >
+      Proyectos Destacados
+    </h2>
+
+    <!-- GRID -->
+
+    <div class="grid md:grid-cols-2 gap-10">
+
+      <!-- PROYECTO 1 -->
+
+      <div
+        data-aos="zoom-in"
+        class="bg-white/5 border border-white/10 rounded-3xl p-10 backdrop-blur-xl hover:scale-[1.03] transition duration-500 shadow-2xl"
+      >
+
+        <div class="flex items-center justify-between mb-6">
 
           <h3 class="text-3xl font-bold">
-            Proyecto Inventario Web
+            Estadías Enero - Abril 2026
           </h3>
 
-          <p class="text-cyan-400 mt-2">
-            2026 • Django • SQLite • PostgreSQL
-          </p>
-
-          <p class="text-slate-300 mt-6 leading-8">
-            Desarrollo de sistema de inventario con CRUD,
-            recursos humanos, soporte técnico y reloj checador.
-          </p>
+          <span class="bg-cyan-500/20 text-cyan-400 px-4 py-2 rounded-xl text-sm">
+            Profesional
+          </span>
 
         </div>
 
-        <div
-          data-aos="fade-up"
-          class="bg-white/5 border border-white/10 p-10 rounded-3xl"
-        >
+        <p class="text-cyan-400 text-lg">
+          Laravel • Python • HTML • CSS • JavaScript
+        </p>
 
-          <h3 class="text-3xl font-bold">
-            Aplicación Flutter
-          </h3>
+        <div class="w-24 h-1 bg-cyan-400 rounded-full mt-5 mb-8"></div>
 
-          <p class="text-cyan-400 mt-2">
-            2025 • Flutter • MySQL
-          </p>
+        <p class="text-slate-300 leading-9 text-lg">
 
-          <p class="text-slate-300 mt-6 leading-8">
-            Aplicación móvil para gestión de rutas y disponibilidad.
-          </p>
+          Desarrollo e implementación
+          de un sistema web moderno enfocado
+          en soluciones empresariales y administrativas.
+
+          Incluye arquitectura backend,
+          bases de datos relacionales,
+          documentación técnica
+          y pruebas funcionales completas.
+
+        </p>
+
+        <div class="flex flex-wrap gap-5 mt-10">
+
+          <a
+            href="/reporte-estadias.pdf"
+            target="_blank"
+            class="bg-cyan-500 hover:bg-cyan-600 px-8 py-4 rounded-2xl font-bold transition hover:scale-105"
+          >
+            Ver PDF
+          </a>
+
+          <a
+            href="/reporte-estadias.pdf"
+            download
+            class="border border-cyan-400 px-8 py-4 rounded-2xl hover:bg-cyan-400 hover:text-black transition"
+          >
+            Descargar
+          </a>
 
         </div>
 
-        <div
-          data-aos="fade-up"
-          class="bg-white/5 border border-white/10 p-10 rounded-3xl"
-        >
+      </div>
+
+      <!-- PROYECTO 2 -->
+
+      <div
+        data-aos="zoom-in"
+        class="bg-white/5 border border-white/10 rounded-3xl p-10 backdrop-blur-xl hover:scale-[1.03] transition duration-500 shadow-2xl"
+      >
+
+        <div class="flex items-center justify-between mb-6">
 
           <h3 class="text-3xl font-bold">
-            Laravel Full Stack
+            Estadías TSU Agosto 2024
           </h3>
 
-          <p class="text-cyan-400 mt-2">
-            2024 - 2025 • Laravel • Vue.js
-          </p>
+          <span class="bg-purple-500/20 text-purple-400 px-4 py-2 rounded-xl text-sm">
+            Académico
+          </span>
 
-          <p class="text-slate-300 mt-6 leading-8">
-            Desarrollo de sitios web personalizados, APIs REST
-            y sistemas administrativos modernos.
-          </p>
+        </div>
+
+        <p class="text-purple-400 text-lg">
+          HTML • CSS • JavaScript
+        </p>
+
+        <div class="w-24 h-1 bg-purple-400 rounded-full mt-5 mb-8"></div>
+
+        <p class="text-slate-300 leading-9 text-lg">
+
+          Desarrollo y documentación
+          de un formulario web para registro
+          de ingresantes de la Universidad Tecnológica del Poniente.
+
+          Proyecto orientado al diseño responsivo,
+          experiencia de usuario
+          y validación de formularios web.
+
+        </p>
+
+        <div class="flex flex-wrap gap-5 mt-10">
+
+          <a
+            href="/estadias-tsu.pdf"
+            target="_blank"
+            class="bg-purple-500 hover:bg-purple-600 px-8 py-4 rounded-2xl font-bold transition hover:scale-105"
+          >
+            Ver PDF
+          </a>
+
+          <a
+            href="/estadias-tsu.pdf"
+            download
+            class="border border-purple-400 px-8 py-4 rounded-2xl hover:bg-purple-400 hover:text-black transition"
+          >
+            Descargar
+          </a>
 
         </div>
 
@@ -331,13 +551,16 @@ onMounted(() => {
 
     </div>
 
-  </section>
+  </div>
+
+</section>
+
 
   <!-- CONTACTO -->
 
   <section
     id="contacto"
-    class="py-32 px-8 bg-slate-900"
+    class="py-32 px-8"
   >
 
     <div class="max-w-4xl mx-auto text-center">
@@ -361,12 +584,12 @@ onMounted(() => {
 
           <Mail />
 
-          Correo
+          josemenaku03@gmail.com
 
         </a>
 
         <a
-          href="https://github.com/"
+          href="https://github.com/MenaKuJose"
           target="_blank"
           class="bg-white/5 border border-white/10 px-8 py-5 rounded-2xl flex items-center gap-3 hover:scale-105 transition"
         >
@@ -390,7 +613,7 @@ onMounted(() => {
         </a>
 
         <a
-          src="https://i.pravatar.cc/250"
+          href="https://wa.me/529999999999"
           target="_blank"
           class="bg-green-500 px-8 py-5 rounded-2xl flex items-center gap-3 hover:scale-105 transition"
         >
